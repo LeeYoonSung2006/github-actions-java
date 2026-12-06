@@ -1,3 +1,5 @@
+![Java CI](https://github.com/LeeYoonSung2006/github-actions-java/actions/workflows/main.yml/badge.svg)
+
 # github-actions-java
 
 
